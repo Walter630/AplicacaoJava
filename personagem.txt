@@ -1,0 +1,316 @@
+turno0walterusou 
+açãoatacar
+dano36
+vida100
+vida264
+turno1walterusou 
+açãoatacar
+dano12
+vida99
+vida252
+turno1peleusou 
+açãoatacar
+dano9
+vida90
+vida252
+turno2peleusou 
+açãoatacar
+dano6
+vida84
+vida251
+turno3peleusou 
+açãoatacar
+dano15
+vida69
+vida215
+turno4walterusou 
+açãoatacar
+dano6
+vida69
+vida29
+turno5walterusou 
+açãoatacar
+dano10
+vida68
+vida2-1
+turno0asdusou 
+açãoatacar
+dano16
+vida-6
+vida210
+turno0walterusou 
+açãoatacar
+dano8
+vida10
+vida22
+turno0asdusou 
+açãoatacar
+dano2
+vida8
+vida22
+turno1walterusou 
+açãoatacar
+dano5
+vida8
+vida2-3
+Turno: 0
+Jogador: asd
+Ação: atacar
+Dano causado: 15
+Vida asd: 14
+Vida asd: -6
+--------------------------
+
+Turno: 0
+Jogador: asd
+Ação: atacar
+Dano causado: 1
+Vida asd: 15
+Vida asd: 9
+--------------------------
+
+Turno: 0
+Jogador: asd
+Ação: atacar
+Dano causado: 12
+Vida asd: 3
+Vida asd: 11
+--------------------------
+
+Turno: 1
+Jogador: asd
+Ação: atacar
+Dano causado: 4
+Vida asd: 3
+Vida asd: 7
+--------------------------
+
+Turno: 2
+Jogador: asd
+Ação: atacar
+Dano causado: 36
+Vida asd: 3
+Vida asd: -29
+--------------------------
+
+Turno: 0
+Jogador: walter
+Ação: atacar
+Dano causado: 9
+Vida walter: 100
+Vida pele: 91
+--------------------------
+
+Turno: 0
+Jogador: pele
+Ação: atacar
+Dano causado: 8
+Vida walter: 92
+Vida pele: 91
+--------------------------
+
+Turno: 1
+Jogador: pele
+Ação: atacar
+Dano causado: 16
+Vida walter: 82
+Vida pele: 91
+--------------------------
+
+Turno: 2
+Jogador: walter
+Ação: atacar
+Dano causado: 1
+Vida walter: 82
+Vida pele: 90
+--------------------------
+
+Turno: 4
+Jogador: pele
+Ação: atacar
+Dano causado: 6
+Vida walter: 71
+Vida pele: 72
+--------------------------
+
+Turno: 4
+Jogador: walter
+Ação: atacar
+Dano causado: 20
+Vida walter: 71
+Vida pele: 52
+--------------------------
+
+Turno: 5
+Jogador: pele
+Ação: atacar
+Dano causado: 18
+Vida walter: 53
+Vida pele: 52
+--------------------------
+
+Turno: 6
+Jogador: pele
+Ação: atacar
+Dano causado: 12
+Vida walter: 41
+Vida pele: 52
+--------------------------
+
+Turno: 5
+Jogador: walter
+Ação: atacar
+Dano causado: 24
+Vida walter: 41
+Vida pele: 28
+--------------------------
+
+Turno: 7
+Jogador: pele
+Ação: atacar
+Dano causado: 6
+Vida walter: 35
+Vida pele: 28
+--------------------------
+
+Turno: 6
+Jogador: walter
+Ação: atacar
+Dano causado: 18
+Vida walter: 35
+Vida pele: 10
+--------------------------
+
+Turno: 8
+Jogador: pele
+Ação: atacar
+Dano causado: 16
+Vida walter: 19
+Vida pele: 10
+--------------------------
+
+Turno: 7
+Jogador: walter
+Ação: atacar
+Dano causado: 12
+Vida walter: 19
+Vida pele: -2
+--------------------------
+
+Turno: 0
+Jogador: walter
+Ação: atacar
+Dano causado: 18
+Vida walter: 100
+Vida pele: 82
+--------------------------
+
+Turno: 0
+Jogador: pele
+Ação: atacar
+Dano causado: 5
+Vida walter: 95
+Vida pele: 82
+--------------------------
+
+Turno: 1
+Jogador: walter
+Ação: atacar
+Dano causado: 10
+Vida walter: 95
+Vida pele: 72
+--------------------------
+
+Turno: 1
+Jogador: pele
+Ação: atacar
+Dano causado: 12
+Vida walter: 83
+Vida pele: 72
+--------------------------
+
+Turno: 2
+Jogador: walter
+Ação: usou poção tipo 1
+Vida walter: 84
+Vida pele: 72
+--------------------------
+
+Turno: 2
+Jogador: pele
+Ação: atacar
+Dano causado: 25
+Vida walter: 59
+Vida pele: 72
+--------------------------
+
+Turno: 3
+Jogador: walter
+Ação: habilidade
+Dano causado: 30
+Vida walter: 59
+Vida pele: 42
+--------------------------
+
+Turno: 3
+Jogador: pele
+Ação: defender
+Vida walter: 59
+Vida pele: 42
+--------------------------
+
+Turno: 4
+Jogador: walter
+Ação: atacar
+Dano causado: 2
+Vida walter: 59
+Vida pele: 40
+--------------------------
+
+Turno: 4
+Jogador: pele
+Ação: atacar
+Dano causado: 6
+Vida walter: 53
+Vida pele: 40
+--------------------------
+
+Turno: 5
+Jogador: walter
+Ação: atacar
+Dano causado: 6
+Vida walter: 53
+Vida pele: 34
+--------------------------
+
+Turno: 5
+Jogador: pele
+Ação: usou poção tipo 3
+Vida walter: 53
+Vida pele: 31
+--------------------------
+
+Turno: 6
+Jogador: walter
+Ação: atacar
+Dano causado: 8
+Vida walter: 53
+Vida pele: 23
+--------------------------
+
+Turno: 6
+Jogador: pele
+Ação: atacar
+Dano causado: 16
+Vida walter: 37
+Vida pele: 23
+--------------------------
+
+Turno: 7
+Jogador: walter
+Ação: atacar
+Dano causado: 30
+Vida walter: 37
+Vida pele: -7
+--------------------------
+
